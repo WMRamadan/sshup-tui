@@ -1,0 +1,8 @@
+# Example config
+servers:
+  - name: My VPS
+    host: user@123.45.67.89
+  - name: Dev Server
+    host: devuser@10.0.0.5
+  - name: Production
+    host: root@prod.example.com
