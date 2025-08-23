@@ -36,7 +36,7 @@ sudo pip3 install . --break-system-packages
 
 ## Features:
 - [x] Interactive TUI
-- [x] Cross Platform
+- [x] Cross Platform (Windows, Linux, Mac, BSD)
 - [x] YAML Based Config
 - [ ] `.ssh/config` Config Editing
 - [x] Command Exection on Host
