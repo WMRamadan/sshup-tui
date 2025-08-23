@@ -46,3 +46,6 @@ sudo pip3 install . --break-system-packages
 - [ ] Autocompletion
 - [ ] History
 - [ ] Key Management
+
+## ToDo:
+- Version 1.0 [Roadmap](./docs/v1-roadmap.md)
