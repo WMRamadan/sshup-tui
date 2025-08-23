@@ -38,6 +38,8 @@ setup(
     },
     include_package_data=True,
     description=str( sshup.__doc__ ),
+    long_description=long_desc(),
+    long_description_content_type="text/markdown",
     url="https://github.com/wmramadan/sshup-tui",
     author=sshup.__author__,
     author_email=sshup.__email__,

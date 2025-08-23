@@ -16,6 +16,7 @@ The project will be updated for each release activity.
 | <li>Bug Fixes</li>| v0.0.6 |
 | <li>Execute Command on Host</li>| v0.0.7 |
 | <li>Add PyPi Description</li>| v0.0.8 |
+| <li>Add Long Description</li>| v0.0.9 |
 
 ## 1.0 Deliverables
 
