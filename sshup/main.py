@@ -2,6 +2,7 @@ import yaml
 import subprocess
 import os
 import sys
+import shutil
 from sshup import __version__
 
 # Try to import curses, use a fallback on Windows
