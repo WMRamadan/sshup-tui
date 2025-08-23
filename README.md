@@ -30,6 +30,7 @@ First run will create a default config file in the below path, make sure to edit
 ## Compatibility:
 - **OS**: Windows 11, macOS, Linux, FreeBSD, OpenBSD
 - **Shell**: Bash, zsh, sh
+- **Python**: 3.9, 3.10, 3.11, 3.12
 
 ## Dev Setup
 
