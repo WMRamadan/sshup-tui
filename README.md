@@ -27,6 +27,10 @@ First run will create a default config file in the below path, make sure to edit
 ~/.sshup/config.yaml
 ```
 
+## Compatibility:
+- **OS**: Windows 11, macOS, Linux, FreeBSD, OpenBSD
+- **Shell**: Bash, zsh, sh
+
 ## Dev Setup
 
 Install from local repo:
