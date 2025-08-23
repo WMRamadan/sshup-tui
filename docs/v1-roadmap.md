@@ -15,6 +15,7 @@ The project will be updated for each release activity.
 | <li>Add Windows 11 Support</li>| v0.0.5 |
 | <li>Bug Fixes</li>| v0.0.6 |
 | <li>Execute Command on Host</li>| v0.0.7 |
+| <li>Add PyPi Description</li>| v0.0.8 |
 
 ## 1.0 Deliverables
 

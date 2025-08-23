@@ -1,6 +1,29 @@
+from pathlib    import Path
 from setuptools import setup, find_packages
 import sshup
 
+##############################################################################
+# Work out the location of the README file.
+def readme():
+    """Return the full path to the README file.
+    :returns: The path to the README file.
+    :rtype: ~pathlib.Path
+    """
+    return Path( __file__ ).parent.resolve() / "README.md"
+
+##############################################################################
+# Load the long description for the package.
+def long_desc():
+    """Load the long description of the package from the README.
+    :returns: The long description.
+    :rtype: str
+    """
+    with readme().open( "r", encoding="utf-8" ) as rtfm:
+        return rtfm.read()
+
+##############################################################################
+# python3 -m build 
+# Setup.
 setup(
     name="sshup",
     version=sshup.__version__,
@@ -14,13 +37,13 @@ setup(
         ],
     },
     include_package_data=True,
-    description="A simple SSH Manager",
+    description=str( sshup.__doc__ ),
     url="https://github.com/wmramadan/sshup-tui",
     author=sshup.__author__,
     author_email=sshup.__email__,
     maintainer=sshup.__maintainer__,
     maintainer_email=sshup.__email__,
-    python_requires=">=3.7",
+    python_requires=">=3.9",
     license=(
         "License :: OSI Approved :: MIT License"
     ),
