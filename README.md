@@ -2,9 +2,9 @@
 
 A Simple SSH Manager
 
-## Usage & Flags:
+## Usage:
 ```
-Usage:
+Commands:
   sshup             Start the interactive menu
   sshup --edit      Open the config file in your default editor
   sshup --list      List configured servers

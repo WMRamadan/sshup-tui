@@ -135,7 +135,7 @@ def print_help():
     help_text = """
 sshup - A simple SSH Manager
 
-Usage:
+Commands:
   sshup             Start the interactive menu
   sshup --edit      Open the config file in your default editor
   sshup --list      List configured servers
