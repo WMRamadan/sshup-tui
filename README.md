@@ -40,7 +40,7 @@ sudo pip3 install . --break-system-packages
 - [x] YAML Based Config
 - [ ] `.ssh/config` Config Editing
 - [x] Command Exection on Host
-- [ ] Command Executiong on Multiple Hosts Simultaneously
+- [ ] Command Execution on Multiple Hosts Simultaneously
 - [ ] Search & Filtering
 - [ ] Grouping
 - [ ] Autocompletion
