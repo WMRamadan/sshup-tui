@@ -53,4 +53,4 @@ sudo pip3 install . --break-system-packages
 - [ ] Key Management
 
 ## ToDo:
-- Version 1.0 [Roadmap](./docs/v1-roadmap.md)
+- Version 1.0 [Roadmap](https://github.com/WMRamadan/sshup-tui/blob/main/docs/v1-roadmap.md)
