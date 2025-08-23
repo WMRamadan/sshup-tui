@@ -40,17 +40,10 @@ sudo pip3 install . --break-system-packages
 ```
 
 ## Features:
-- [x] Interactive TUI
-- [x] Cross Platform (Windows, Linux, Mac, BSD)
-- [x] YAML Based Config
-- [ ] `.ssh/config` Config Editing
-- [x] Command Exection on Host
-- [ ] Command Execution on Multiple Hosts Simultaneously
-- [ ] Search & Filtering
-- [ ] Grouping
-- [ ] Autocompletion
-- [ ] History
-- [ ] Key Management
+- Interactive TUI
+- Cross Platform (Windows, Linux, Mac, BSD)
+- YAML Based Config
+- Command Exection on Host
 
 ## ToDo:
 - Version 1.0 [Roadmap](https://github.com/WMRamadan/sshup-tui/blob/main/docs/v1-roadmap.md)
