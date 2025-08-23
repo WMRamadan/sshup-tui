@@ -15,7 +15,7 @@ setup(
     },
     include_package_data=True,
     description="A simple SSH Manager",
-    url="https://github.com/wmramadan/sshup",
+    url="https://github.com/wmramadan/sshup-tui",
     author=sshup.__author__,
     author_email=sshup.__email__,
     maintainer=sshup.__maintainer__,

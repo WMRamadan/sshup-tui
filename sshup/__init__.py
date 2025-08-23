@@ -7,5 +7,5 @@ __copyright__  = "Copyright 2025, Wael Ramadan"
 __credits__    = [ "Wael Ramadan" ]
 __maintainer__ = "Wael Ramadan"
 __email__      = "wamramadan@gmail.com"
-__version__    = "0.0.1"
+__version__    = "0.0.2"
 __licence__    = "MIT"
