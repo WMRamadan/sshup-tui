@@ -33,3 +33,14 @@ Install from local repo:
 ```
 sudo pip3 install . --break-system-packages
 ```
+
+## Features:
+- [x] Interactive TUI
+- [x] Cross Platform
+- [ ] `.ssh/config` Config Editing
+- [ ] Command Executiong on Multiple Hosts
+- [ ] Search & Filtering
+- [ ] Grouping
+- [ ] Autocompletion
+- [ ] History
+- [ ] Key Management
