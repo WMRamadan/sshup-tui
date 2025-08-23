@@ -1,3 +1,7 @@
+# SSHUP
+
+A Simple SSH Manager
+
 ## Setup
 
 ```
