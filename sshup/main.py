@@ -1,8 +1,22 @@
-import curses
 import yaml
 import subprocess
 import os
 import sys
+from sshup import __version__
+
+# Try to import curses, use a fallback on Windows
+try:
+    import curses
+except ImportError:
+    if os.name == 'nt':
+        try:
+            import pip
+            subprocess.run([sys.executable, "-m", "pip", "install", "windows-curses"])
+            import curses
+        except Exception:
+            curses = None
+    else:
+        curses = None
 
 DEFAULT_CONFIG = """servers:
   - name: My VPS
@@ -67,9 +81,19 @@ def run_launcher(stdscr):
             break
 
 def edit_config():
-    """Open the config in the user's default editor."""
-    editor = os.environ.get("EDITOR", "nano")
-    subprocess.run([editor, CONFIG_FILE])
+    """Open the config in the user's editor (cross-platform)."""
+    editor = os.environ.get("EDITOR")
+    if not editor:
+        if os.name == "nt":
+            # Use notepad on Windows
+            subprocess.run(["notepad", CONFIG_FILE])
+        else:
+            # Use nano or vi on Unix-like systems
+            editor = "nano" if shutil.which("nano") else "vi"
+            subprocess.run([editor, CONFIG_FILE])
+    else:
+        # Environment variable defined
+        subprocess.run([editor, CONFIG_FILE])
 
 def list_servers():
     """Print all configured servers."""
@@ -78,6 +102,8 @@ def list_servers():
     for s in servers:
         print(f"- {s['name']} ({s['host']})")
 
+def print_version():
+    print(f"sshup version {__version__}")
 
 def print_help():
     """Show available options."""
@@ -85,15 +111,17 @@ def print_help():
 sshup - A simple SSH Manager
 
 Usage:
-  sshup           Start the interactive menu
-  sshup --edit    Open the config file in your default editor
-  sshup --list    List configured servers
-  sshup --help    Show this help message
+  sshup             Start the interactive menu
+  sshup --edit      Open the config file in your default editor
+  sshup --list      List configured servers
+  sshup --version   Get sshup version number
+  sshup --help      Show this help message
 
 Flags:
-  -e, --edit   Edit the config file
-  -l, --list   List all servers
-  -h, --help   Show this help message
+  -e, --edit    Edit the config file
+  -l, --list    List all servers
+  -v, --version Show version number
+  -h, --help    Show this help message
 """
     print(help_text.strip())
 
@@ -108,6 +136,9 @@ def main():
             return
         elif arg in ("--list", "-l"):
             list_servers()
+            return
+        elif arg in ("--version", "-v"):
+            print_version()
             return
         elif arg in ("--help", "-h"):
             print_help()

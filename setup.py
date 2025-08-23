@@ -33,6 +33,7 @@ setup(
         "Operating System :: POSIX :: Linux",
         "Operating System :: POSIX :: BSD :: FreeBSD",
         "Operating System :: POSIX :: BSD :: OpenBSD",
+        "Operating System :: Microsoft :: Windows :: Windows 11",
         "Programming Language :: Python :: 3.7",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
