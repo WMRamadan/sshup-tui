@@ -39,7 +39,8 @@ sudo pip3 install . --break-system-packages
 - [x] Cross Platform
 - [x] YAML Based Config
 - [ ] `.ssh/config` Config Editing
-- [ ] Command Executiong on Multiple Hosts
+- [x] Command Exection on Host
+- [ ] Command Executiong on Multiple Hosts Simultaneously
 - [ ] Search & Filtering
 - [ ] Grouping
 - [ ] Autocompletion
