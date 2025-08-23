@@ -17,6 +17,7 @@ The project will be updated for each release activity.
 | <li>Execute Command on Host</li>| v0.0.7 |
 | <li>Add PyPi Description</li>| v0.0.8 |
 | <li>Add Long Description</li>| v0.0.9 |
+| <li>Update Python Version Compatibility| TBD |
 
 ## 1.0 Deliverables
 
