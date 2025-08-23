@@ -103,6 +103,30 @@ def list_servers():
     for s in servers:
         print(f"- {s['name']} ({s['host']})")
 
+def run_command_on_server(stdscr, servers, command):
+    curses.curs_set(0)
+    curses.init_pair(1, curses.COLOR_BLACK, curses.COLOR_CYAN)
+
+    current_idx = 0
+    while True:
+        draw_menu(stdscr, servers, current_idx)
+        stdscr.addstr(len(servers) + 3, 2, f"Command: {command}", curses.A_DIM)
+        stdscr.refresh()
+
+        key = stdscr.getch()
+
+        if key == curses.KEY_UP and current_idx > 0:
+            current_idx -= 1
+        elif key == curses.KEY_DOWN and current_idx < len(servers) - 1:
+            current_idx += 1
+        elif key in [curses.KEY_ENTER, 10, 13]:  # Enter
+            selected_server = servers[current_idx]["host"]
+            curses.endwin()  # Exit TUI before running command
+            subprocess.run(["ssh", "-t", selected_server, command])
+            break
+        elif key == 27:  # ESC
+            break
+
 def print_version():
     print(f"sshup version {__version__}")
 
@@ -115,12 +139,14 @@ Usage:
   sshup             Start the interactive menu
   sshup --edit      Open the config file in your default editor
   sshup --list      List configured servers
+  sshup --cmd       Run a command on the host
   sshup --version   Get sshup version number
   sshup --help      Show this help message
 
 Flags:
   -e, --edit    Edit the config file
   -l, --list    List all servers
+  -c, --cmd     Run command on host
   -v, --version Show version number
   -h, --help    Show this help message
 """
@@ -137,6 +163,14 @@ def main():
             return
         elif arg in ("--list", "-l"):
             list_servers()
+            return
+        elif arg in ("--cmd", "-c"):
+            if len(sys.argv) < 3:
+                print("Usage: sshup --cmd <command>")
+                return
+            command = " ".join(sys.argv[2:])
+            servers = load_config(CONFIG_FILE)
+            curses.wrapper(run_command_on_server, servers, command)
             return
         elif arg in ("--version", "-v"):
             print_version()
