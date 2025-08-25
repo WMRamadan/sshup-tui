@@ -20,6 +20,11 @@ Flags:
   -h, --help    Show this help message
 ```
 
+## Installation:
+```
+pip3 install sshup
+```
+
 ## Config:
 
 First run will create a default config file in the below path, make sure to edit with the correct credentials:
